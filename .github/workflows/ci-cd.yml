@@ -34,7 +34,7 @@ jobs:
         run: go mod download
 
       - name: Build
-        run: go build -v -o bin/go-calc ./...
+        run: go build -v -o bin/go-calc .
 
       - name: Run tests
         run: go test -v ./...
